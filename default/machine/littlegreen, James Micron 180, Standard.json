@@ -1,6 +1,6 @@
 {
-    "bed_custom_model": "/home/james/Printables/PrintersForAnts/Micron/Slicer/micron-bed-model-simple-180.stl",
-    "bed_custom_texture": "/home/james/Printables/PrintersForAnts/Micron/Slicer/micron-180-grid-green.png",
+    "bed_custom_model": "C:\\\\Users\\\\James\\\\Printables\\\\PrintersForAnts\\\\Micron\\\\Slicer\\\\micron-bed-model-simple-180.stl",
+    "bed_custom_texture": "C:\\\\Users\\\\James\\\\Printables\\\\PrintersForAnts\\\\Micron\\\\Slicer\\\\micron-180-grid-green.png",
     "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;[layer_z]\n",
     "from": "User",
     "inherits": "Voron 2.4 350 0.4 nozzle",

@@ -7,9 +7,19 @@
 		"0"
 	],
 	"fan_max_speed": [
+		"50",
+		"50",
+		"50",
+		"50",
+		"50",
 		"50"
 	],
 	"fan_min_speed": [
+		"50",
+		"50",
+		"50",
+		"50",
+		"50",
 		"50"
 	],
 	"filament_cost": [
@@ -19,9 +29,19 @@
 		"1.03"
 	],
 	"filament_extruder_variant": [
-		"Direct Drive Standard"
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
 	],
 	"filament_flow_ratio": [
+		"0.945",
+		"0.96",
+		"0.96",
+		"0.96",
+		"0.96",
 		"0.96"
 	],
 	"filament_settings_id": [
@@ -43,9 +63,19 @@
 	"inherits": "Generic ABS @System",
 	"name": "Polymaker ABS at deere",
 	"nozzle_temperature": [
+		"255",
+		"255",
+		"255",
+		"255",
+		"255",
 		"255"
 	],
 	"nozzle_temperature_initial_layer": [
+		"255",
+		"255",
+		"255",
+		"255",
+		"255",
 		"255"
 	],
 	"slow_down_layer_time": [

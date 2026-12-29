@@ -54,7 +54,7 @@
 		"0.3"
 	],
 	"name": "deere - James Voron 350",
-	"print_host": "192.168.1.238",
+	"print_host": "192.168.1.60",
 	"printable_height": "250",
 	"printer_extruder_id": [
 		"1"
